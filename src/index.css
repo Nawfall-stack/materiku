@@ -1,0 +1,80 @@
+@import url("https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap");
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: #f8fafc;
+  font-family: "Amiri", "Noto Naskh Arabic", serif;
+}
+
+.reveal {
+  direction: rtl;
+  color: #1e293b;
+  font-size: 25px;
+}
+
+.reveal .slides {
+  text-align: right;
+}
+
+.reveal .slides section {
+  height: 100%;
+  box-sizing: border-box;
+  padding: 35px 55px;
+}
+
+.reveal h1,
+.reveal h2,
+.reveal h3 {
+  color: #0f172a;
+  font-family: inherit;
+  font-weight: 800;
+}
+
+.reveal h2 {
+  font-size: 1.65em;
+  margin-bottom: 0.7em;
+}
+
+.reveal p,
+.reveal li {
+  font-size: 0.85em;
+  line-height: 1.8;
+}
+
+.reveal ul {
+  display: block;
+  margin-right: 1em;
+}
+
+.reveal li {
+  margin-bottom: 0.35em;
+}
+
+.reveal .progress {
+  height: 4px;
+}
+
+.reveal .controls {
+  direction: ltr;
+}
+
+.reveal .slides section .fragment {
+  opacity: 0;
+}
+
+.reveal .slides section .fragment.visible {
+  opacity: 1;
+}
+
+.reveal .slide-number {
+  direction: ltr;
+  font-family: sans-serif;
+}
